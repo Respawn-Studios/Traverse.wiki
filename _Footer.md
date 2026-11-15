@@ -1,0 +1,1 @@
+Found a missing step? [Improve a guide](https://github.com/Respawn-Studios/Traverse/blob/main/CONTRIBUTING.md) or [ask the community](https://github.com/Respawn-Studios/Traverse/discussions). Check your download's release notes for version-specific behavior.

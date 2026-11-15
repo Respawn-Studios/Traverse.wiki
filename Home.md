@@ -1,19 +1,23 @@
 # Welcome to Traverse
 
-Traverse is a free, open-source Mac file explorer from Respawn Studios. Keep folders side by side, work with servers and archives, and edit text without leaving your workspace.
+A little more room for your files. Traverse brings folders, servers, archives, text editing and storage tools into one native Mac workspace.
 
-## Find your way
+## Pick a place to start
 
-- [Downloads and release notes](https://github.com/Respawn-Studios/Traverse/releases)
-- [Feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md): panes, file operations, editing, connections, archives and storage tools.
-- [Build from source](https://github.com/Respawn-Studios/Traverse/blob/main/docs/engineering/DEVELOPMENT_SETUP.md) and [make your first contribution](https://github.com/Respawn-Studios/Traverse/blob/main/CONTRIBUTING.md). No CLA or copyright assignment is required.
-- [Roadmap](https://github.com/Respawn-Studios/Traverse/blob/main/docs/ROADMAP.md): ideas we are excited to explore together.
-- [Privacy](https://github.com/Respawn-Studios/Traverse/blob/main/PRIVACY.md) and [security reports](https://github.com/Respawn-Studios/Traverse/blob/main/SECURITY.md).
+| I want to… | Take me there |
+| --- | --- |
+| Install Traverse or check for an update | [[Get started]] |
+| Put folders side by side and keep my layout | [[Work with panes]] |
+| Connect to SFTP or SMB | [[Connect to a server]] |
+| Compress, extract or work inside a ZIP | [[Work with archives]] |
+| Undo something or understand a result | [[Undo and recovery]] |
+| Edit text, inspect storage or check a drive | [[Editor and storage tools]] |
+| Build Traverse or make a contribution | [[Build and contribute]] |
 
-The guides live beside the code so a behavior change and its documentation can be reviewed in the same pull request. This wiki is a starting point, rather than another copy to keep in sync. Check the notes for your downloaded version; source on main can be ahead of a release.
+These are short walkthroughs. The [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) has the detailed capability list, and the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) follows public releases. Check the notes for your downloaded version: source on `main` can be ahead of it.
 
-## Say hello
+## Come say hello
 
-Ask a question in [Discussions](https://github.com/Respawn-Studios/Traverse/discussions), report a reproducible bug in [Issues](https://github.com/Respawn-Studios/Traverse/issues), or join the [Respawn Studios Discord](https://discord.gg/UdKp2uQBQy). Please review logs and screenshots for private details before sharing them.
+Ask for help in [Discussions](https://github.com/Respawn-Studios/Traverse/discussions), bring a reproducible bug to [Issues](https://github.com/Respawn-Studios/Traverse/issues), or join the [Respawn Studios Discord](https://discord.gg/UdKp2uQBQy). Please take a quick look at logs and screenshots for private details before posting them.
 
-If Traverse makes your day a little easier, you can [buy the studio a coffee](https://buymeacoffee.com/respawnstudios). It is entirely optional; every app feature stays free.
+Traverse is free and open source under [GPLv3](https://github.com/Respawn-Studios/Traverse/blob/main/LICENSE). If it saves you a few clicks, you can [buy the studio a coffee](https://buymeacoffee.com/respawnstudios). The coffee is optional; the features aren't locked behind it.
