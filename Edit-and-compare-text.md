@@ -12,7 +12,15 @@ For an eligible archive member, the save review can update the original archive.
 
 ## Compare two local files
 
-Select two files in the browser and choose **Compare Files**. The first and second items in display order open on the corresponding sides in the configured comparison app. **General** can prefer an installed supported app such as FileMerge, VS Code, Kaleidoscope or Beyond Compare. Comparison does not modify either original by itself.
+Select two files in the browser. Choose **Compare Text Files…** for an eligible pair in Traverse, or use **Compare Files** to open the configured comparison app. The first and second items in display order set the comparison sides. **General** can prefer an installed app such as FileMerge, VS Code, Kaleidoscope or Beyond Compare.
+
+In Traverse 0.4.0, use **Split Diff** to read side by side or **Unified Diff** to read the changes in one list. **Find in Diff** can search either version. Use the change map or Next Change to move through a long comparison.
+
+## Check JSON before saving
+
+In a JSON or JSONC editor, choose **Edit → JSON → Check JSON**. Select an issue and choose **Go to Issue** to move to its line and column. Use **Check Against JSON Schema…** to choose a local draft 2020-12 schema. The check covers supported rules and leaves your draft and Undo history in place.
+
+For working and committed versions of a project, see [[Review a Git project]].
 
 ## Keep a draft through a remote conflict
 

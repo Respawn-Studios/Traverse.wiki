@@ -13,6 +13,7 @@ A little more room for your files. Traverse brings folders, servers, archives, t
 | Connect to SFTP or SMB | [[Connect to a server]] |
 | Compress, extract or work inside a ZIP or TAR | [[Work with archives]] |
 | Review a draft, compare files or recover text | [[Edit and compare text]] |
+| Compare Git revisions, review the index or stage a change | [[Review a Git project]] |
 | Undo something or understand a result | [[Undo and recovery]] |
 | Inspect storage or check a drive | [[Editor and storage tools]] |
 | Build Traverse or make a contribution | [[Build and contribute]] |

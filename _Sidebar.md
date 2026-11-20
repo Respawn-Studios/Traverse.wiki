@@ -11,6 +11,7 @@
 - [[Connect to a server]]
 - [[Work with archives]]
 - [[Edit and compare text]]
+- [[Review a Git project]]
 - [[Editor and storage tools]]
 
 **When you need help**
