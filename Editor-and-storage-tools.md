@@ -2,11 +2,7 @@
 
 ## A lightweight editor beside your files
 
-Open an eligible local, SFTP, SMB or ZIP document with **Edit in Traverse**. Opening preferences choose which supported types use the editor. Documents can use native tabs or separate windows.
-
-Syntax colours cover common code, configuration and markup formats. JSON/JSONC formatting, indentation, bracket completion, Find/Replace and line commands have their own controls in Editor Defaults. They help you edit; they don't execute code or replace a language server.
-
-Remote Save stays tied to the connection and original file. If the server's copy changed, Traverse can refuse the stale Save while keeping your edited text. Saved Versions offers offline read-only review. A ZIP text Save uses the archive update review instead of a separate remote write.
+Open an eligible local, server or archive document in the native editor. [[Edit and compare text]] walks through checking changes before Save and keeping an edited draft after a conflict.
 
 ## Find the space worth investigating
 
@@ -21,5 +17,7 @@ Drives groups volumes, health, benchmarks and analysis. Selecting a device doesn
 Live health monitoring is opt-in and limited to supported internal drives. The date and availability of a reading matter. USB bridges, Hackintosh drivers and other hardware can expose different information.
 
 A benchmark needs a writable folder and an explicit Start. It writes and verifies Traverse's own scratch file; Stop and cleanup remain part of the flow. Compare matching completed workloads rather than treating a cached result as raw-disk speed.
+
+In 0.3.0, **Quick Mix** runs separate sequential and 4 KiB random workloads. Open **Measurement details** for timing and block counts. Use the latency chart to see how many operations fell in each range, then compare runs with matching workload, cache and size settings. A gap between the median and the slowest buckets can matter even when the overall rate looks steady.
 
 Formatting, partitioning and physical APFS volume changes are not ordinary available workflows. Use Disk Utility for those tasks. See the [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) for the current limits.

@@ -1,12 +1,22 @@
-**Traverse guides**
+**Start here**
 
 - [[Home]]
 - [[Get started]]
+
+**Everyday work**
+
 - [[Work with panes]]
+- [[Find files]]
+- [[Keyboard navigation]]
 - [[Connect to a server]]
 - [[Work with archives]]
-- [[Undo and recovery]]
+- [[Edit and compare text]]
 - [[Editor and storage tools]]
+
+**When you need help**
+
+- [[Undo and recovery]]
+- [[Troubleshoot a workspace]]
 - [[Build and contribute]]
 
 [Releases](https://github.com/Respawn-Studios/Traverse/releases) · [Changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md)

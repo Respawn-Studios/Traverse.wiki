@@ -1,0 +1,21 @@
+# Edit and compare text
+
+Use **Edit in Traverse** on an eligible local, SFTP, SMB or archive file. Public 0.3.0 supports eligible text in ZIP and plain, gzip and bzip2 TAR. Opening preferences choose native tabs or separate editor windows.
+
+## Check a draft before saving
+
+1. Edit the file. Use **Find** within a document or **Find in Open Editors** across the buffers you already have open.
+2. Open **Compare Changes**. One side represents the last loaded or saved text. The other side captures your draft when you open or refresh the comparison.
+3. Jump back to the editor to make any corrections, then save. Standard native Undo covers edits in the draft. Eligible saved versions use **Saved Versions** or the operation history.
+
+For an eligible archive member, the save review can update the original archive. A separate archive copy or **Save a Text Copy** is useful when you want the draft outside the original. See [[Work with archives]] for the archive preparation and Undo steps.
+
+## Compare two local files
+
+Select two files in the browser and choose **Compare Files**. The first and second items in display order open on the corresponding sides in the configured comparison app. **General** can prefer an installed supported app such as FileMerge, VS Code, Kaleidoscope or Beyond Compare. Comparison does not modify either original by itself.
+
+## Keep a draft through a remote conflict
+
+If a remote Save is refused because the original changed, keep the editor open. Look at **Before Save** and **Edited Text** if a result needs review. Save a local text copy if you want a separate record before reloading the remote version. Review the operation status before trying another Save. [[Connect to a server]] covers connection identity and Write permissions.
+
+The [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) lists formatting and syntax options.

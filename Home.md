@@ -8,13 +8,17 @@ A little more room for your files. Traverse brings folders, servers, archives, t
 | --- | --- |
 | Install Traverse or check for an update | [[Get started]] |
 | Put folders side by side and keep my layout | [[Work with panes]] |
+| Find a file by name or narrow the list in front of me | [[Find files]] |
+| Navigate and act without leaving the keyboard | [[Keyboard navigation]] |
 | Connect to SFTP or SMB | [[Connect to a server]] |
-| Compress, extract or work inside a ZIP | [[Work with archives]] |
+| Compress, extract or work inside a ZIP or TAR | [[Work with archives]] |
+| Review a draft, compare files or recover text | [[Edit and compare text]] |
 | Undo something or understand a result | [[Undo and recovery]] |
-| Edit text, inspect storage or check a drive | [[Editor and storage tools]] |
+| Inspect storage or check a drive | [[Editor and storage tools]] |
 | Build Traverse or make a contribution | [[Build and contribute]] |
+| Work out why a location or action is unavailable | [[Troubleshoot a workspace]] |
 
-These are short walkthroughs. The [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) has the detailed capability list, and the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) follows public releases. Check the notes for your downloaded version: source on `main` can be ahead of it.
+These walkthroughs cover the public direct edition. Start with the [release notes](https://github.com/Respawn-Studios/Traverse/releases) for your build, use the [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) for details, and follow the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) for public changes.
 
 ## Come say hello
 

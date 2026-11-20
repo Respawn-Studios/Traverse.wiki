@@ -23,4 +23,4 @@ Save a workspace profile for a layout you return to. Reopening a profile restore
 
 Settings offers Explorer, Mac and Custom behavior. Explorer includes F2 Rename, F4 Address, F5 Refresh, F6 Focus and Delete to Trash. Command shortcuts remain available, and text fields keep their normal editing keys. Find a Command helps you discover the commands available in the current window.
 
-See the [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#workspace-and-navigation) for workspace, appearance and accessibility options.
+Use [[Keyboard navigation]] for a complete source-to-destination flow and [[Find files]] to choose a search scope. The [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#workspace-and-navigation) covers workspace, appearance and accessibility options.

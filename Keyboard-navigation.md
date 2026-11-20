@@ -1,0 +1,22 @@
+# Keyboard navigation
+
+Choose **Mac**, **Explorer** or **Custom** in Settings. The selected preset and the current focus both matter. Typing inside the address bar or editor keeps the text field's normal shortcuts.
+
+| Action | Key in the public 0.3.0 presets |
+| --- | --- |
+| Move focus among the sidebar, address, search and file list | **F6** forward, **Shift-F6** backward |
+| Switch tabs in a pane | **Control-Tab** or **Control-Shift-Tab** |
+| Open the focused selection's context menu | **Shift-F10** |
+| Preview a selected item | **Space** in the file list |
+| Rename, edit the address or refresh in Explorer behavior | **F2**, **F4** or **F5** |
+
+Hold **Fn** with function keys on a keyboard that uses them for brightness or media controls. Find the corresponding commands in **Go → Keyboard Navigation** and **Window**. **Find a Command** is handy when you know the action and want to see the shortcut in the active window.
+
+## Try a handoff between two panes
+
+1. Open source and destination in separate panes. Move focus into the source file list and use the arrow keys to select an item.
+2. Preview with **Space**, then close the preview to return to the selection.
+3. Copy the item. Move focus to the destination pane and check its address before pasting. An eligible local selection can also use **Copy to Other Pane**.
+4. Inspect the operation result and the destination listing. See [[Undo and recovery]] for an eligible completed change.
+
+Keyboard differences between local folders, archives and servers follow the commands each location supports. If a shortcut seems to do nothing, check the active pane, the selected item and any binding changed under **Custom**.
