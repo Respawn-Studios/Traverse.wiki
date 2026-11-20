@@ -11,7 +11,7 @@ Keep the source and destination in sight. A Traverse workspace supports up to fo
 
 Local, server and archive panes look familiar but can offer different actions. A server-to-local drag uses Download. An archive-to-local copy uses extraction. Dragging to Finder is a separate capability; use a Traverse pane or an explicit destination for remote downloads.
 
-Hover over the divider between two panes to swap, balance or rotate them. The buttons follow the shared edge of the two panes you are over. Short dividers use **More Pane Actions**, and you can drag the resize line itself as usual.
+Hover over a pane divider to swap its sides, balance their size or rotate the split. The buttons center beside the shared edge of the panes under your pointer. Compare and Copy use that neighboring pair when available. Short dividers use **More Pane Actions**. You can drag the resize line as usual.
 
 ## Navigate without starting over
 

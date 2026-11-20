@@ -25,4 +25,6 @@ A benchmark needs a writable folder. When you start it, Traverse writes and veri
 3. Run the same workload again with matching cache and size settings. Use **Compare Quick Mix with** to choose the earlier completed run and review the two workloads side by side.
 4. In Traverse 0.4.0, use **Copy Results → Comparison table** to paste matched rates and P95 latency into a spreadsheet. **Repeat Benchmark** starts from the selected result’s settings.
 
+For one run or Quick Mix pair, choose its **metrics table** under **Copy Results**. Each write and read phase gets its own row. An interrupted run leaves unfinished rates blank.
+
 Formatting, partitioning and physical APFS volume changes are not ordinary available workflows. Use Disk Utility for those tasks. See the [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) for the current limits.

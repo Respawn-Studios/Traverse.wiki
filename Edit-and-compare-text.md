@@ -25,9 +25,11 @@ In Traverse 0.4.0, use **Split Diff** to read side by side or **Unified Diff** t
 
 The check leaves your draft and Undo history in place. It works offline and reports a schema rule it cannot check. See the [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) for supported rules and file limits.
 
-Press F5 at a property name to ask your local schema for suggestions. For a new property, Traverse selects the value so you can type over it straight away. Use **Check Against Current JSON Schema** to run the same check again without another chooser.
+Press F5 at a property name to see suggestions from your local schema. When you add a property, Traverse selects its placeholder value. Type your own value or press F5 again to see declared choices. **Check Against Current JSON Schema** runs another check without opening the chooser again.
 
-Click the gutter arrow to fold a balanced multiline block. Find opens any fold containing a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
+If the issue points to a missing colon or comma, **Repair Missing Delimiter** can insert it when that one change makes the whole draft parse. Undo restores the original draft.
+
+Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, or INI or TOML section. Find opens the fold that contains a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
 
 For working and committed versions of a project, see [[Review a Git project]].
 
