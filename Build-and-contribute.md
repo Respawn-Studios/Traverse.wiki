@@ -14,11 +14,17 @@ python3 -B tools/dev.py run --skip-build
 
 The setup guide also covers building an Intel app from Apple Silicon. Use the compiler and dependencies pinned by the checkout so other contributors can reproduce your build.
 
+## Build from a release's source kit
+
+1. Download the `Traverse-source-…tar.gz` asset from [Releases](https://github.com/Respawn-Studios/Traverse/releases), then extract `Traverse-project-source.tar.gz` and `WorkerDependencies.tar.gz` from it into a new directory.
+2. Open the extracted `Traverse-…` project folder. The `CargoCaches` folder sits next to it. Copy the `sftp/registry` directory into `.build/ssh-profile-tooling/cargo-home/` and the `smb/registry` directory into `.build/b10-network-tooling/cargo-home/`.
+3. Install the compiler using `python3 -B tools/worker_setup.py --install-toolchain`, then run `python3 -B tools/dev.py build --unsigned`. The worker registry data now comes from the kit. The compiler download is a separate step if it isn't already installed in the checkout.
+
 ## Make one useful change
 
 Find the existing module that owns the behavior, keep filesystem work out of UI callbacks, and reuse the normal operation and presentation paths. Add focused validation for the behavior you changed. A documentation fix doesn't need an entire app regression run.
 
-Pull requests into `main` run ExplorerKit natively on Apple Silicon and Intel, with separate jobs on macOS 15 and newer macOS versions. GitHub compiles both unsigned app variants using the reference Apple Silicon toolchain. Open the [checks](https://github.com/Respawn-Studios/Traverse/actions/workflows/pull-request.yml) to see which OS, architecture, and toolchain ran each job.
+Pull requests into `main` run ExplorerKit natively on Apple Silicon and Intel, with separate jobs on macOS 15 and newer macOS versions. GitHub compiles both unsigned app variants using the reference Apple Silicon toolchain. Each check reports the OS, architecture and toolchain it used. [Pull request checks](https://github.com/Respawn-Studios/Traverse/actions/workflows/pull-request.yml)
 
 Use the [engineering guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/engineering/README.md) for source ownership and validation, and [Contributing](https://github.com/Respawn-Studios/Traverse/blob/main/CONTRIBUTING.md) for the PR workflow. Add a small user guide update when behavior changes. The [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) is where people look for what changed.
 
