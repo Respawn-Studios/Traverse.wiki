@@ -1,6 +1,6 @@
 # Edit and compare text
 
-Use **Edit in Traverse** on an eligible local, SFTP, SMB or archive file. Public 0.3.0 supports eligible text in ZIP and plain, gzip and bzip2 TAR. Opening preferences choose native tabs or separate editor windows.
+Use **Edit in Traverse** on an eligible local, SFTP, SMB or archive file. The editor can work on text in ZIP and plain, gzip and bzip2 TAR. Opening preferences choose native tabs or separate editor windows.
 
 ## Check a draft before saving
 
@@ -18,12 +18,14 @@ In Traverse 0.4.0, use **Split Diff** to read side by side or **Unified Diff** t
 
 ## Check JSON before saving
 
-In a JSON or JSONC editor, choose **Edit → JSON → Check JSON**. Select an issue and choose **Go to Issue** to move to its line and column. Use **Check Against JSON Schema…** to choose a local draft 2020-12 schema. The check covers supported rules and leaves your draft and Undo history in place.
+1. Open a JSON or JSONC draft and choose **Edit → JSON → Check JSON**.
+2. Select an issue and choose **Go to Issue** to move to its line and column.
+3. If your project has a schema, choose **Check Against JSON Schema…** and pick its local draft 2020-12 file. For example, a schema can require a `port` of at least `1`, or require a different property for each connection type.
+
+The check leaves your draft and Undo history in place. It works offline and reports a schema rule it cannot check. See the [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) for supported rules and file limits.
 
 For working and committed versions of a project, see [[Review a Git project]].
 
 ## Keep a draft through a remote conflict
 
 If a remote Save is refused because the original changed, keep the editor open. Look at **Before Save** and **Edited Text** if a result needs review. Save a local text copy if you want a separate record before reloading the remote version. Review the operation status before trying another Save. [[Connect to a server]] covers connection identity and Write permissions.
-
-The [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) lists formatting and syntax options.
