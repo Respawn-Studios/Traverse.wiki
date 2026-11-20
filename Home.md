@@ -24,4 +24,4 @@ These walkthroughs cover the public direct edition. Start with the [release note
 
 Ask for help in [Discussions](https://github.com/Respawn-Studios/Traverse/discussions), bring a reproducible bug to [Issues](https://github.com/Respawn-Studios/Traverse/issues), or join the [Respawn Studios Discord](https://discord.gg/UdKp2uQBQy). Please take a quick look at logs and screenshots for private details before posting them.
 
-Traverse is free and open source under [GPLv3](https://github.com/Respawn-Studios/Traverse/blob/main/LICENSE). If it saves you a few clicks, you can [buy the studio a coffee](https://buymeacoffee.com/respawnstudios). The coffee is optional; the features aren't locked behind it.
+Traverse is free and open source under GPLv3. If it saves you a few clicks, the studio takes its coffee with a side of bug reports. [License](https://github.com/Respawn-Studios/Traverse/blob/main/LICENSE) · [Buy the studio a coffee](https://buymeacoffee.com/respawnstudios)
