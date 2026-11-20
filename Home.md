@@ -17,11 +17,12 @@ A little more room for your files. Traverse brings folders, servers, archives, t
 | Inspect storage or check a drive | [[Editor and storage tools]] |
 | Build Traverse or make a contribution | [[Build and contribute]] |
 | Work out why a location or action is unavailable | [[Troubleshoot a workspace]] |
+| Ask for help, propose a change, or share a tip | [[Get help and share ideas]] |
 
 These walkthroughs cover the public direct edition. Start with the [release notes](https://github.com/Respawn-Studios/Traverse/releases) for your build, use the [feature guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md) for details, and follow the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) for public changes.
 
 ## Come say hello
 
-Ask for help in [Discussions](https://github.com/Respawn-Studios/Traverse/discussions), bring a reproducible bug to [Issues](https://github.com/Respawn-Studios/Traverse/issues), or join the [Respawn Studios Discord](https://discord.gg/UdKp2uQBQy). Please take a quick look at logs and screenshots for private details before posting them.
+Start in [[Get help and share ideas]] for questions, bug reports, and examples of workflows that could be easier. You can also join the [Respawn Studios Discord](https://discord.gg/UdKp2uQBQy).
 
 Traverse is free and open source under GPLv3. If it saves you a few clicks, the studio takes its coffee with a side of bug reports. [License](https://github.com/Respawn-Studios/Traverse/blob/main/LICENSE) · [Buy the studio a coffee](https://buymeacoffee.com/respawnstudios)

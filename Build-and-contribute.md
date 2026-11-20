@@ -18,7 +18,7 @@ The setup guide also covers building an Intel app from Apple Silicon. Use the co
 
 Find the existing module that owns the behavior, keep filesystem work out of UI callbacks, and reuse the normal operation and presentation paths. Add focused validation for the behavior you changed. A documentation fix doesn't need an entire app regression run.
 
-Pull requests into `main` run the ExplorerKit suites on native Apple Silicon and Intel runners. GitHub also compiles the unsigned app for both architectures using the reference Apple Silicon toolchain. Open the [checks](https://github.com/Respawn-Studios/Traverse/actions/workflows/pull-request.yml) to see the result for each job.
+Pull requests into `main` run ExplorerKit natively on Apple Silicon and Intel, with separate jobs on macOS 15 and newer macOS versions. GitHub compiles both unsigned app variants using the reference Apple Silicon toolchain. Open the [checks](https://github.com/Respawn-Studios/Traverse/actions/workflows/pull-request.yml) to see which OS, architecture, and toolchain ran each job.
 
 Use the [engineering guide](https://github.com/Respawn-Studios/Traverse/blob/main/docs/engineering/README.md) for source ownership and validation, and [Contributing](https://github.com/Respawn-Studios/Traverse/blob/main/CONTRIBUTING.md) for the PR workflow. Add a small user guide update when behavior changes. The [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md) is where people look for what changed.
 

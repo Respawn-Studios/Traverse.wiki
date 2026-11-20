@@ -17,6 +17,7 @@
 
 - [[Undo and recovery]]
 - [[Troubleshoot a workspace]]
+- [[Get help and share ideas]]
 - [[Build and contribute]]
 
 [Releases](https://github.com/Respawn-Studios/Traverse/releases) · [Changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md)
