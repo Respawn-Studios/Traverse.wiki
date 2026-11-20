@@ -18,6 +18,8 @@ Open a folder you want to work with, then add a second pane when you need a dest
 
 The direct download uses your normal macOS account access. macOS privacy controls and file permissions still apply. A permission prompt isn't a request for your password in chat, and an administrator account doesn't automatically grant write access to every folder.
 
+In **Settings → Permissions**, use **Remember a Folder or Drive…** for locations you return to, or **Open Full Disk Access…** to open the relevant System Settings pane. To open a selected Finder folder in Traverse, choose **Finder → Services → Open in Traverse**. You can assign a keyboard shortcut in macOS Keyboard settings.
+
 Coming from a private beta or Preview? Finish pending operations there and quit it before replacing it. The public direct edition has separate app data; old recovery records are not silently migrated.
 
 ## Updates and privacy

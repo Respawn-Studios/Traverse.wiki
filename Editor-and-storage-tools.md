@@ -21,7 +21,7 @@ A benchmark needs a writable folder. When you start it, Traverse writes and veri
 ## Compare two Quick Mix runs
 
 1. In **Drives → Benchmarks**, select a writable location on the drive. Choose **Quick Mix** to run sequential and 4 KiB random workloads together.
-2. Open **Measurement details** for timing and block counts. Look at the latency chart to see how often individual file operations took longer, even when the average rate looked steady.
+2. Read sequential runs in MB/s and 4 KiB random runs in IOPS. Open **Measurement details** for both rates, timing and block counts. Look at the latency chart to see how often individual file operations took longer, even when the average rate looked steady.
 3. Run the same workload again with matching cache and size settings. Use **Compare Quick Mix with** to choose the earlier completed run and review the two workloads side by side.
 4. In Traverse 0.4.0, use **Copy Results → Comparison table** to paste matched rates and P95 latency into a spreadsheet. **Repeat Benchmark** starts from the selected result’s settings.
 

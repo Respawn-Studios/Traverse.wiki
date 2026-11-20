@@ -5,6 +5,7 @@ Start with the active pane and the latest operation result. A restored workspace
 | What happened | Where to look first |
 | --- | --- |
 | A saved folder will not open | Check that the volume is mounted and that Traverse has access to the exact folder. Open it manually once if prompted. |
+| A cloud file has a cloud badge and no thumbnail | Use the provider's download or offline command for that item. Its normal preview and editor commands become available when macOS has the file locally and the format is supported. |
 | A remote folder stopped updating | Check the server connection and the selected directory. Use the saved entry to reconnect after checking any trust or sign-in prompt. |
 | A file is still missing after a copy or move | Inspect **Results** for that item and keep the source and retained recovery work available until you can verify the destination. |
 | A restored archive asks you to prepare it again | Reopen or prepare the archive from its current file. Review the target anew if it changed on disk. |

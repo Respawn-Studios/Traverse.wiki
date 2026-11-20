@@ -18,18 +18,18 @@ In Traverse 0.4.0, use **Split Diff** to read side by side or **Unified Diff** t
 
 ## Check JSON before saving
 
-1. Open a JSON or JSONC draft. Use the footer's **JSON issue** button to jump to a problem as you type.
-2. Choose **Indent JSON as Written** from **Edit → JSON** when everything is on one line and a missing bracket or colon stops ordinary formatting. The indentation changes and the original tokens stay in place.
+1. Open a JSON or JSONC draft. Use the footer's **JSON issue** button to jump to a problem as you type. Click the issue count to reopen a list after a larger check. F8 and Shift-F8 move between findings.
+2. Choose **Indent JSON as Written** from **Edit → JSON** when ordinary formatting stops at a syntax error. Recognizable properties and array items can go on separate lines even if a comma is missing. Your original tokens stay in place.
 3. Use **Check JSON** for a separate review. For `.jsonl` or `.ndjson` files, **Check JSON Lines** reports findings by record.
 4. If your project has a schema, choose **Check Against JSON Schema…** and pick its local draft 2020-12 file. For example, a schema can require a `port` of at least `1` or require a different property for each connection type.
 
 The check leaves your draft and Undo history in place. It works offline and reports a schema rule it cannot check. See the [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) for supported rules and file limits.
 
-Press F5 at a property name to see suggestions from your local schema. When you add a property, Traverse selects its placeholder value. Type your own value or press F5 again to see declared choices. **Check Against Current JSON Schema** runs another check without opening the chooser again.
+Press F5 at a property name to see suggestions from your local schema, with types and descriptions where available. When you add a property, Traverse selects its placeholder value. Type your own value or press F5 again to see choices and any valid scalar default. **Check Against Current JSON Schema** runs another check without opening the chooser again.
 
 If the issue points to a missing colon or comma, **Repair Missing Delimiter** can insert it when that one change makes the whole draft parse. Undo restores the original draft.
 
-Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, or INI or TOML section. Find opens the fold that contains a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
+Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, INI or TOML section, or a recognized YAML mapping or multiline value. Find opens the fold that contains a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
 
 For working and committed versions of a project, see [[Review a Git project]].
 
