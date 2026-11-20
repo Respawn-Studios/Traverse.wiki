@@ -18,11 +18,16 @@ In Traverse 0.4.0, use **Split Diff** to read side by side or **Unified Diff** t
 
 ## Check JSON before saving
 
-1. Open a JSON or JSONC draft and choose **Edit → JSON → Check JSON**.
-2. Select an issue and choose **Go to Issue** to move to its line and column.
-3. If your project has a schema, choose **Check Against JSON Schema…** and pick its local draft 2020-12 file. For example, a schema can require a `port` of at least `1`, or require a different property for each connection type.
+1. Open a JSON or JSONC draft. Use the footer's **JSON issue** button to jump to a problem as you type.
+2. Choose **Indent JSON as Written** from **Edit → JSON** when everything is on one line and a missing bracket or colon stops ordinary formatting. The indentation changes and the original tokens stay in place.
+3. Use **Check JSON** for a separate review. For `.jsonl` or `.ndjson` files, **Check JSON Lines** reports findings by record.
+4. If your project has a schema, choose **Check Against JSON Schema…** and pick its local draft 2020-12 file. For example, a schema can require a `port` of at least `1` or require a different property for each connection type.
 
 The check leaves your draft and Undo history in place. It works offline and reports a schema rule it cannot check. See the [editor reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#text-editor) for supported rules and file limits.
+
+Press F5 at a property name to ask your local schema for suggestions. For a new property, Traverse selects the value so you can type over it straight away. Use **Check Against Current JSON Schema** to run the same check again without another chooser.
+
+Click the gutter arrow to fold a balanced multiline block. Find opens any fold containing a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
 
 For working and committed versions of a project, see [[Review a Git project]].
 
