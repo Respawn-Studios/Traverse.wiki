@@ -2,7 +2,7 @@
 
 Choose **Mac**, **Explorer** or **Custom** in Settings. The selected preset and the current focus both matter. Typing inside the address bar or editor keeps the text field's normal shortcuts.
 
-| Action | Key in the public 0.3.0 presets |
+| Action | Key |
 | --- | --- |
 | Move focus among the sidebar, address, search and file list | **F6** forward, **Shift-F6** backward |
 | Switch tabs in a pane | **Control-Tab** or **Control-Shift-Tab** |
@@ -20,3 +20,7 @@ Hold **Fn** with function keys on a keyboard that uses them for brightness or me
 4. Inspect the operation result and the destination listing. See [[Undo and recovery]] for an eligible completed change.
 
 Keyboard differences between local folders, archives and servers follow the commands each location supports. If a shortcut seems to do nothing, check the active pane, the selected item and any binding changed under **Custom**.
+
+## Inside the editor
+
+F5 opens name completion or suggestions from a selected JSON schema. F8 and Shift-F8 move between checked JSON issues. For editing a long file, the **View → Code Folding** and **Go → Outline** menus include their own shortcuts. [[Edit and compare text]] walks through the JSON and folding controls.

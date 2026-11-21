@@ -8,6 +8,8 @@ Use **Edit in Traverse** on an eligible local, SFTP, SMB or archive file. The ed
 2. Open **Compare Changes**. One side represents the last loaded or saved text. The other side captures your draft when you open or refresh the comparison.
 3. Jump back to the editor to make any corrections, then save. Standard native Undo covers edits in the draft. Eligible saved versions use **Saved Versions** or the operation history.
 
+If you often reach for names declared in the same file, turn on **Suggest local names inline** under **Settings → Tools → Editor Defaults**. At the end of a line, type at least three characters. Tab accepts a visible match, and Escape dismisses it. F5 opens the picker for more choices or Unicode names.
+
 For an eligible archive member, the save review can update the original archive. A separate archive copy or **Save a Text Copy** is useful when you want the draft outside the original. See [[Work with archives]] for the archive preparation and Undo steps.
 
 ## Compare two local files
@@ -29,7 +31,7 @@ Press F5 at a property name to see suggestions from your local schema, with type
 
 If the issue points to a missing colon or comma, **Repair Missing Delimiter** can insert it when that one change makes the whole draft parse. Undo restores the original draft.
 
-Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, INI or TOML section, or a recognized YAML mapping or multiline value. Find opens the fold that contains a match.
+Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, INI or TOML section, or a recognized YAML mapping or multiline value. **View → Code Folding → Fold Top-Level Blocks** shows the outer structure in one step. Find opens the fold that contains a match.
 
 When you scroll into a long block, click its name beside the file path to jump to the start. Option-click that same name or use **Go → Choose Visible Scope…** to choose a parent block. **Go → Previous Text Location** takes you back to the selection and view you left.
 
