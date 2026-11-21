@@ -2,22 +2,24 @@
 
 ## The quick route
 
-Select local files or a folder and choose **Compress to ZIP**. Traverse uses the current preferences and keeps your originals. **Compress…** opens the full configuration when you want to choose the archive type, name or other options.
+Select local files or a folder and choose the quick **Compress to ZIP** action. If you've changed the quick format in **Settings → Operations**, the action names that format instead. Traverse keeps your originals. Use **Compress…** to choose the name, format and available compression settings for one archive.
 
 For an archive you've received, the quick extraction action creates its own named folder. **Extract…** opens the destination review. Existing names are checked before anything is published.
 
 ## Browse first, extract later
 
-Open ZIP or plain TAR in a Traverse tab and browse their folders. You can edit the archive address, inspect Properties and preview supported members. Use **Browse Archive…** to look inside a Python wheel and copy out supported members.
+Open a ZIP or TAR in a Traverse tab and browse its folders. You can edit the archive address, inspect Properties and preview supported members without extracting the whole archive.
 
-Gzip and bzip2 TAR need a **Prepare** step before browsing or extraction. Preparation uses temporary storage, and restarting Traverse does not decompress the archive automatically.
+In 0.4.0, **Browse Archive** also lets you inspect JAR, EPUB, CBZ and Python wheel packages, then copy out supported members.
 
-Copy/Paste to a local pane uses the checked extraction flow. A single selected folder arrives under its own name; a group keeps its archive paths inside a fresh folder. Eligible deliveries have recorded Undo, including after restart.
+Gzip and bzip2 TARs need preparation before you can browse them. Opening one deliberately can start that step. If you're returning to an old tab or a changed archive, choose **Prepare** when prompted.
 
-## Change a ZIP or TAR
+To take out a few items, copy them and paste into a local Traverse pane. One selected folder arrives under its own name. A group keeps its archive paths in a fresh folder. In 0.3.0 you can also drag files and folders from ZIP and supported TAR archives to Finder. Use **File → Undo File Operation** for an eligible delivery, even after restarting Traverse.
 
-Supported ZIPs allow member Rename, Add, Remove, file/folder creation, internal Copy/Cut/Paste and eligible text editing. The review offers an update to the original or a separate ZIP copy. A copy leaves the original unchanged. Updating the original retains the operation's recovery information.
+## Change an archive
 
-A changed original, unsupported member metadata or unsafe name can stop the write. Don't work around that by removing security attributes. Review the result and keep your draft or choose a supported copy route.
+In a supported ZIP or TAR, edit an eligible text member in Traverse and choose **Save** to review the archive change. Rename, Add, Remove, file and folder creation, and internal Copy/Cut/Paste are also available on eligible members. For ZIP, the review can offer a separate ZIP copy if you'd like to keep the original as it is.
 
-Plain, gzip and bzip2 TAR can also be created and edited. When adding a file, **Keep Both** leaves the existing member in place. Check the [format table](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md#archives) for encryption, ZIP64 and metadata limits.
+For an occupied name when adding to a TAR, **Keep Both** leaves the existing member in place. Use **Replace Files** only when you intend to replace the matching file. If an archive changed while you were working, review the current file and keep your edited draft.
+
+Check the format table for limits on encryption, ZIP64 and member metadata. [Archive guide for 0.3.0](https://github.com/Respawn-Studios/Traverse/blob/v0.3.0/docs/guides/features.md#archives)

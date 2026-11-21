@@ -26,6 +26,10 @@ Before attaching a screenshot or pasting a report, remove names, paths, server
 details, and document contents that shouldn't appear in public. See
 [[Troubleshoot a workspace]] for the local report and review controls.
 
+For an idea, show a task you do today and the part that takes the most effort.
+A sketch or a short clip is welcome. For a question, search Discussions for the
+command or result you saw, then add your version and what you've already tried.
+
 ## Help the next person find the answer
 
 If an answer solves your question, mark it as the answer. If you find the solution

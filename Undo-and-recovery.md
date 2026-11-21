@@ -8,6 +8,8 @@ Use **Undo File Operation** for the eligible recorded change. You can also inspe
 
 **Skip** leaves a conflict alone. **Keep Both** chooses a numbered name. **Replace** and folder **Merge**, where offered, require an explicit choice. A move across volumes keeps the source until the destination has been validated and committed.
 
+Try **Keep Both** when you're sorting similar files and want to inspect both copies later. After the copy finishes, open **Results** to see the name Traverse picked. If you undo that copy, Traverse checks the numbered file before removing it. If you've edited it in the meantime, keep it and review the result before proceeding.
+
 ## If the result needs attention
 
 Open Results or the operation history and look at the affected item. A stopped, partial or uncertain outcome isn't the same as a completed copy. Stop requests cancellation; cleanup can still need time before the job settles.
