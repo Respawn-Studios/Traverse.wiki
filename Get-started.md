@@ -2,21 +2,35 @@
 
 ## Install
 
-Download the DMG for your Mac from [Releases](https://github.com/Respawn-Studios/Traverse/releases), open it, and drag Traverse to Applications. Use the Apple Silicon download for an M-series Mac and the Intel download when that architecture is offered by the release. Apple menu → About This Mac tells you which you have. Traverse requires macOS 15 or later.
+Download the DMG from [Releases](https://github.com/Respawn-Studios/Traverse/releases),
+open it, and drag Traverse to Applications. Choose Apple Silicon for an M-series
+Mac or Intel for an Intel Mac. Check **Apple menu → About This Mac** if you're unsure.
+Traverse requires macOS 15 or later.
 
-Prefer a terminal? Our [Homebrew tap](https://github.com/Respawn-Studios/homebrew-tap) provides:
+Prefer a terminal? The [Homebrew tap](https://github.com/Respawn-Studios/homebrew-tap)
+picks the package for your Mac.
 
 ```sh
 brew install --cask respawn-studios/tap/traverse
 ```
 
-Homebrew selects the package offered for your architecture. Earlier 0.1.x releases support Apple Silicon; check the release notes before choosing an older download.
+If Homebrew asks you to trust the cask, run `brew tap respawn-studios/tap` and
+`brew trust --cask respawn-studios/tap/traverse`, then try the install again.
+Open Traverse from Applications. If macOS asks you to confirm opening the copy
+you just installed, choose **Open**.
+
+The 0.4.0 DMGs passed startup and quit on native Apple Silicon and Intel macOS 15
+runners. Homebrew installed the same signed packages on both.
+[DMG checks](https://github.com/Respawn-Studios/Traverse/actions/runs/44887598659) ·
+[Homebrew checks](https://github.com/Respawn-Studios/Traverse/actions/runs/44887598673)
 
 ## Your first folder
 
 Open a folder you want to work with, then add a second pane when you need a destination beside it. You can keep exploring without committing to a complicated layout. [[Work with panes]] covers the useful shortcuts.
 
-The direct download uses your normal macOS account access. macOS privacy controls and file permissions still apply. A permission prompt isn't a request for your password in chat, and an administrator account doesn't automatically grant write access to every folder.
+Traverse works with your normal macOS account access. Use macOS permission
+prompts for protected local folders. On a server, your access follows that
+server's file and account permissions.
 
 In **Settings → Permissions**, use **Remember a Folder or Drive…** for locations you return to, or **Open Full Disk Access…** to open the relevant System Settings pane. To open a selected Finder folder in Traverse, choose **Finder → Services → Open in Traverse**. You can assign a keyboard shortcut in macOS Keyboard settings.
 

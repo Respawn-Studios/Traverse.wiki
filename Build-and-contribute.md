@@ -16,9 +16,12 @@ The setup guide also covers building an Intel app from Apple Silicon. Use the co
 
 ## Build from a release's source kit
 
-1. Download the `Traverse-source-…tar.gz` asset from [Releases](https://github.com/Respawn-Studios/Traverse/releases) and unpack it into a new directory. Unpack the two archives inside it named `Traverse-project-source.tar.gz` and `WorkerDependencies.tar.gz`. You should now see a `Traverse-…` project folder and a `CargoCaches` folder.
-2. Inside the project, create `.build/ssh-profile-tooling/cargo-home/` and `.build/b10-network-tooling/cargo-home/` if needed. Copy `CargoCaches/sftp/registry` into the first folder and `CargoCaches/smb/registry` into the second.
-3. From the project folder, run `python3 -B tools/worker_setup.py --install-toolchain`, followed by `python3 -B tools/dev.py build --unsigned`. The worker registry data comes from the kit. The setup command downloads the pinned compiler if the project doesn't already have it.
+Start with the `Traverse-source-…tar.gz` asset from
+[Releases](https://github.com/Respawn-Studios/Traverse/releases). It includes the
+project and its locked worker dependencies. The 0.4.0 source kit built from fresh
+extractions for both CPUs using the bundled dependencies and the pinned Rust
+compiler. The same setup works without a Git checkout or a Developer ID.
+[Source kit setup](https://github.com/Respawn-Studios/Traverse/blob/main/docs/engineering/DEVELOPMENT_SETUP.md#build-from-the-release-source-kit)
 
 ## Make one useful change
 
