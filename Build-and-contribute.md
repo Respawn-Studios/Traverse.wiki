@@ -16,9 +16,9 @@ The setup guide also covers building an Intel app from Apple Silicon. Use the co
 
 ## Build from a release's source kit
 
-1. Download the `Traverse-source-…tar.gz` asset from [Releases](https://github.com/Respawn-Studios/Traverse/releases), then extract `Traverse-project-source.tar.gz` and `WorkerDependencies.tar.gz` from it into a new directory.
-2. Open the extracted `Traverse-…` project folder. The `CargoCaches` folder sits next to it. Copy the `sftp/registry` directory into `.build/ssh-profile-tooling/cargo-home/` and the `smb/registry` directory into `.build/b10-network-tooling/cargo-home/`.
-3. Install the compiler using `python3 -B tools/worker_setup.py --install-toolchain`, then run `python3 -B tools/dev.py build --unsigned`. The worker registry data now comes from the kit. The compiler download is a separate step if it isn't already installed in the checkout.
+1. Download the `Traverse-source-…tar.gz` asset from [Releases](https://github.com/Respawn-Studios/Traverse/releases) and unpack it into a new directory. Unpack the two archives inside it named `Traverse-project-source.tar.gz` and `WorkerDependencies.tar.gz`. You should now see a `Traverse-…` project folder and a `CargoCaches` folder.
+2. Inside the project, create `.build/ssh-profile-tooling/cargo-home/` and `.build/b10-network-tooling/cargo-home/` if needed. Copy `CargoCaches/sftp/registry` into the first folder and `CargoCaches/smb/registry` into the second.
+3. From the project folder, run `python3 -B tools/worker_setup.py --install-toolchain`, followed by `python3 -B tools/dev.py build --unsigned`. The worker registry data comes from the kit. The setup command downloads the pinned compiler if the project doesn't already have it.
 
 ## Make one useful change
 
