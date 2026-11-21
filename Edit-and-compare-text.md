@@ -29,7 +29,9 @@ Press F5 at a property name to see suggestions from your local schema, with type
 
 If the issue points to a missing colon or comma, **Repair Missing Delimiter** can insert it when that one change makes the whole draft parse. Undo restores the original draft.
 
-Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, INI or TOML section, or a recognized YAML mapping or multiline value. Find opens the fold that contains a match. While you scroll, the scope beside the file path gives you a quick way back to the visible block.
+Click the gutter arrow to fold a balanced multiline block, Python class or function, Markdown heading, INI or TOML section, or a recognized YAML mapping or multiline value. Find opens the fold that contains a match.
+
+When you scroll into a long block, click its name beside the file path to jump to the start. Option-click that same name or use **Go → Choose Visible Scope…** to choose a parent block. **Go → Previous Text Location** takes you back to the selection and view you left.
 
 For working and committed versions of a project, see [[Review a Git project]].
 
