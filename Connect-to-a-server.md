@@ -1,6 +1,11 @@
 # Connect to a server
 
-Choose Go → Connect to Server, select SFTP or SMB, and enter the endpoint and account your server expects. Start with a folder you know the account can access.
+Open **This Mac → Network Storage → +** or choose **Go → Connections → Add
+Network Connection…**. Search the catalog for **SFTP** or **SMB**, then enter
+the endpoint and account your server expects. Start with a folder you know
+the account can access. **Use Server Address…** starts from a known address.
+**Find Nearby Servers** lists advertised local services when macOS permits
+discovery. For iCloud or another synced drive, see [[Work with synced cloud storage]].
 
 ## SFTP
 

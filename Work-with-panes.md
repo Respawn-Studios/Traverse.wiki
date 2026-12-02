@@ -17,7 +17,11 @@ Hover over a pane divider to swap its sides, balance their size or rotate the sp
 
 Click the address to edit a path, use the suggestions, or step through the breadcrumbs. Back, Forward and Up keep your place. Each pane can use its own view, sort and filter.
 
-Pin useful locations in the sidebar. Drag categories or saved locations to reorder them, hide the sidebar when you need more width, and reopen it from the footer. Its previous size and order are remembered.
+Pin useful locations in the sidebar. Drag categories or saved locations to
+reorder them. Drag the sidebar divider to close or reveal it, or reopen it
+from the footer. Its previous size and order are remembered. On This Mac,
+drive and connection cards reflow when a pane or the sidebar changes width.
+Search keeps its scope beside the query as the space changes.
 
 Save a workspace profile for a layout you return to. Reopening a profile restores its arrangement; it doesn't silently sign in to a server or resume an unfinished transfer.
 

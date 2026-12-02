@@ -6,13 +6,14 @@ Start with the active pane and the latest operation result. A restored workspace
 | --- | --- |
 | A saved folder will not open | Check that the volume is mounted and that Traverse has access to the exact folder. Open it manually once if prompted. |
 | A cloud file has a cloud badge and no thumbnail | Use the provider's download or offline command for that item. Its normal preview and editor commands become available when macOS has the file locally and the format is supported. |
+| A synced drive does not reopen | Check that its provider is signed in and that the chosen folder is still available. Use **Try Again** if shown. If the folder changed, choose it again in Network Storage. |
 | A remote folder stopped updating | Check the server connection and the selected directory. Use the saved entry to reconnect after checking any trust or sign-in prompt. |
 | A file is still missing after a copy or move | Inspect **Results** for that item and keep the source and retained recovery work available until you can verify the destination. |
 | A restored archive asks you to prepare it again | Reopen or prepare the archive from its current file. Review the target anew if it changed on disk. |
 | An update is missing | Check your installed version, Mac architecture and the matching [release notes](https://github.com/Respawn-Studios/Traverse/releases). For Homebrew installations, check the official cask. |
 | Controls or text feel crowded | Enlarge the interface in Settings and give the window more room. Use Reduced motion or system Reduce Motion if that helps. |
 
-See [[Undo and recovery]] for stopped or uncertain writes and [[Connect to a server]] for failed sign-in, changed identity and destination access.
+See [[Undo and recovery]] for stopped or uncertain writes, [[Connect to a server]] for connection problems and [[Work with synced cloud storage]] for provider-managed folders. **Help → Diagnostic Details…** can show the latest completed folder-access check.
 
 ## Share a report you can stand behind
 

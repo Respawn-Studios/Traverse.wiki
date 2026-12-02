@@ -18,9 +18,9 @@ The setup guide also covers building an Intel app from Apple Silicon. Use the co
 
 Start with the `Traverse-source-…tar.gz` asset from
 [Releases](https://github.com/Respawn-Studios/Traverse/releases). It includes the
-project and its locked worker dependencies. The 0.4.0 source kit built from fresh
-extractions for both CPUs using the bundled dependencies and the pinned Rust
-compiler. The same setup works without a Git checkout or a Developer ID.
+project and its locked worker dependencies. Use the source kit attached to
+the version you want to build and verify it against the release's SHA-256
+checksums. The kit's setup works without a Git checkout or a Developer ID.
 [Source kit setup](https://github.com/Respawn-Studios/Traverse/blob/main/docs/engineering/DEVELOPMENT_SETUP.md#build-from-the-release-source-kit)
 
 ## Make one useful change

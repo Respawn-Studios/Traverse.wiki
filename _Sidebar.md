@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Get started]]
+- [[What is new in 0.5.0]]
 
 **Everyday work**
 
@@ -9,6 +10,7 @@
 - [[Find files]]
 - [[Keyboard navigation]]
 - [[Connect to a server]]
+- [[Work with synced cloud storage]]
 - [[Work with archives]]
 - [[Edit and compare text]]
 - [[Review a Git project]]

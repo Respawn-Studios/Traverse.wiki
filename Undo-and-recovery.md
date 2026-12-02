@@ -16,6 +16,23 @@ Open Results or the operation history and look at the affected item. A stopped, 
 
 Avoid retrying an uncertain remote write or deleting its retained work just to clear the list. Review what was submitted, what remains locally and whether the connection is available. For remote editor conflicts, **Before Save** and **Edited Text** let you compare the captured versions without reconnecting.
 
+In 0.5.0, select several eligible entries in **Needs Attention** and dismiss
+their reminders together. Use **Dismiss All Reminders**, or **Dismiss Shown
+Reminders** in a filtered view, where offered. The records and retained
+files stay in **History**. Choose **Return to Needs Attention** on a dismissed
+record if you want to see it again. **Clear Finished** in the queue removes
+settled cards while leaving ongoing work and history available.
+
+## Keep copy staging on an external APFS volume
+
+Select an eligible external APFS volume in **Drives → Overview** or
+**Volumes**, then choose **Private Copy Storage…**. The volume needs
+ownership enabled and a writable root owned by your account. Traverse can
+stage an eligible folder copy or group of regular files in one private
+location on that drive. Existing recovery data stays where it was recorded.
+If the location cannot be verified, reconnect the same volume before
+retrying or undoing an eligible copied item.
+
 ## What Traverse Trash shows
 
 Move to Trash uses **macOS Trash**. Traverse Trash groups the items Traverse recorded, so you can restore an eligible deletion session together. It doesn't replace Finder's Trash or display everything other apps deleted.

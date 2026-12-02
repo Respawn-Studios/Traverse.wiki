@@ -2,6 +2,21 @@
 
 Use **Edit in Traverse** on an eligible local, SFTP, SMB or archive file. The editor can work on text in ZIP and plain, gzip and bzip2 TAR. Opening preferences choose native tabs or separate editor windows.
 
+## Create a file or recognize one without an extension
+
+Choose **New File…** in an eligible folder and enter the full name, such as
+`settings.json` or `notes`. An empty extensionless file starts as plain text.
+Traverse can recognize distinctive source, data, configuration and subtitle
+content. You can choose the language yourself. When saving a new copy, edit
+the suggested extension or keep the name extensionless. Original files keep
+their names. The browser can also preview supported extensionless images,
+documents, archives and media using their headers.
+
+In a narrow editor window, a document preview moves below the text. Use
+**Edit → Selection** for selection commands and **Edit → Search Scope → Find
+in Project…** for text saved in eligible project files. Search remains scoped
+to the shown project or selected subfolder. See [[Find files]] for more.
+
 ## Check a draft before saving
 
 1. Edit the file. Use **Find** within a document or **Find in Open Editors** across the buffers you already have open.
@@ -39,4 +54,4 @@ For working and committed versions of a project, see [[Review a Git project]].
 
 ## Keep a draft through a remote conflict
 
-If a remote Save is refused because the original changed, keep the editor open. Look at **Before Save** and **Edited Text** if a result needs review. Save a local text copy if you want a separate record before reloading the remote version. Review the operation status before trying another Save. [[Connect to a server]] covers connection identity and Write permissions.
+If a remote Save is refused because the original changed, keep the editor open. Look at **Before Save** and **Edited Text** if a result needs review. Save a local text copy if you want a separate record before reloading the remote version. Review the operation status before trying another Save. [[Connect to a server]] covers connection identity and write permissions. For folders managed by a sync app, see [[Work with synced cloud storage]].

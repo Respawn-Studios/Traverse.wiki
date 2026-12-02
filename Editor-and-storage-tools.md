@@ -10,6 +10,18 @@ Open Storage Analysis for a folder to see charts, largest items and groupings. S
 
 A saved result keeps its scan date. Reopen it to review those results. Choose **Refresh** to update it using eligible previous observations, or **Scan Every Folder** for a full scan. **Forget** removes the saved result from Traverse's list.
 
+## Compare saved scans
+
+After a compatible **Refresh** of a folder with saved results, look under
+**Overview → Change Since Previous Scan**. Use
+**Increases** or **Decreases** to see what accounts for the change. Expand
+**Show Changes** on a folder for its recorded children. **Copy Changes** and
+**Copy Breakdown** use saved results, so they do not start another scan.
+
+In **Largest Files**, use a type or filename filter and **Minimum Size**
+to focus on what is consuming space. Minimum Size uses the active Logical
+or Allocated column. Files with unknown sizes are counted separately.
+
 ## Drives, health and benchmarks
 
 Drives groups volumes, health, benchmarks and analysis. Selecting a device doesn't start a write test. SMART values need hardware and enclosure support, so an unavailable reading is never presented as a healthy result.
@@ -23,7 +35,7 @@ A benchmark needs a writable folder. When you start it, Traverse writes and veri
 1. In **Drives → Benchmarks**, select a writable location on the drive. Choose **Quick Mix** to run sequential and 4 KiB random workloads together.
 2. Read sequential runs in MB/s and 4 KiB random runs in IOPS. Open **Measurement details** for both rates, timing and block counts. Look at the latency chart to see how often individual file operations took longer, even when the average rate looked steady.
 3. Run the same workload again with matching cache and size settings. Use **Compare Quick Mix with** to choose the earlier completed run and review the two workloads side by side.
-4. In Traverse 0.4.0, use **Copy Results → Comparison table** to paste matched rates and P95 latency into a spreadsheet. **Repeat Benchmark** starts from the selected result’s settings.
+4. Use **Copy Results → Comparison table** to paste matched rates and P95 latency into a spreadsheet. **Repeat Benchmark** starts from the selected result’s settings.
 
 For one run or Quick Mix pair, choose its **metrics table** under **Copy Results**. Each write and read phase gets its own row. An interrupted run leaves unfinished rates blank.
 

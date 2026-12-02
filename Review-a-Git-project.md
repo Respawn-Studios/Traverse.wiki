@@ -10,6 +10,12 @@ Open a local checkout in Traverse 0.4.0 or later. **Git Tools** appears in the b
 
 Use **Review Staged Changes…** for the index against HEAD. An unmerged file can show Base, Ours and Theirs. On a branch or commit comparison, turn on **Compare entire repository** when you want to start at the repository root.
 
+In 0.5.0, choose **Compare With Local Branch…** from the Git footer and type
+to narrow the branches. Choose **Compare Branch** to open the review or
+press Escape to return. **Switch Checkout…** is a separate action for
+changing branches. Enable **Show Git index counts in the footer** in
+Settings to keep an eye on what is staged.
+
 ## Stage what you have reviewed
 
 Choose **Stage Saved File…** for one eligible file. The review uses the bytes saved to disk. Save an editor draft first if those changes should be included. **Unstage File…** restores the entry from HEAD and leaves your working files and drafts in place.
