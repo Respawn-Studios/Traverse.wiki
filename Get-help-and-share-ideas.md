@@ -13,10 +13,14 @@ take one click? A short description of what you're trying to do is a good start.
 
 ## Give someone enough to try it
 
-Open **Traverse → About Traverse** for the version and build. Include the
+Open **Help → About Traverse** for the version and build. Include the
 macOS version and whether you're on Apple Silicon or Intel if they might matter.
 Say where you started, what you selected, and what command you used. A tiny
 example folder or archive can give someone an exact path to reproduce the issue.
+
+For a permission issue, **Help → Diagnostic Details…** can include the latest
+completed folder-access check. Review the details before sharing them.
+For the changes in your build, use **Help → What's New…**.
 
 If something stopped in the middle, share the outcome shown in **Results** and
 keep the original and any recovery work available. [[Undo and recovery]]

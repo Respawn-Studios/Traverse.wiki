@@ -21,6 +21,14 @@ Hold **Fn** with function keys on a keyboard that uses them for brightness or me
 
 Keyboard differences between local folders, archives and servers follow the commands each location supports. If a shortcut seems to do nothing, check the active pane, the selected item and any binding changed under **Custom**.
 
+In the 0.5.0 Git branch chooser, type a branch name, use the arrow keys to
+select a result and press Return to compare it. Escape brings you back to the
+folder. See [[Review a Git project]].
+
 ## Inside the editor
 
 F5 opens name completion or suggestions from a selected JSON schema. F8 and Shift-F8 move between checked JSON issues. For editing a long file, the **View → Code Folding** and **Go → Outline** menus include their own shortcuts. [[Edit and compare text]] walks through the JSON and folding controls.
+
+Use **Edit → Selection** to find commands that adjust the text selection.
+In **Find in Project**, press Return to search, then use the arrow keys and
+Return to open a result. See [[Find files]] for scope choices.
