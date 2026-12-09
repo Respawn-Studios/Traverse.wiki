@@ -9,7 +9,10 @@ A little more room for your files. Traverse brings local folders, 9 cloud storag
 | I want to… | Take me there |
 | --- | --- |
 | Install Traverse, run Guided Setup, or check for updates | [[Get started]] |
+| See everything new in Traverse 0.6.1 (Upcoming / Preview) | [[What is new in 0.6.1]] |
 | See everything new in Traverse 0.6.0 | [[What is new in 0.6.0]] |
+| Customize themes, Liquid Glass transparency, and the sidebar | [[Themes and customization]] |
+| Set Traverse as your default folder app and use Finder Color Tags | [[Default folder app and Finder tags]] |
 | Put folders side by side, use Miller Columns, and customize the sidebar | [[Work with panes]] |
 | Connect Google Drive, OneDrive, Dropbox, pCloud, S3, WebDAV, SFTP, or SMB | [[Cloud storage and servers]] |
 | Find a file by name or search contents | [[Find files]] |
@@ -21,6 +24,7 @@ A little more room for your files. Traverse brings local folders, 9 cloud storag
 | Analyze storage, find duplicates, or run Quick Format and First Aid | [[Editor and storage tools]] |
 | Undo an operation or inspect recovery records | [[Undo and recovery]] |
 | Build Traverse from source or contribute | [[Build and contribute]] |
+| Review operational App Logs, privacy redaction, and cache cleanup | [[App logs, privacy, and storage hygiene]] |
 | Troubleshoot permissions or unavailable actions | [[Troubleshoot a workspace]] |
 | Ask for help or share ideas | [[Get help and share ideas]] |
 

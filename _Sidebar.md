@@ -2,12 +2,15 @@
 
 - [[Home]]
 - [[Get started]]
+- [[What is new in 0.6.1]]
 - [[What is new in 0.6.0]]
 - [[What is new in 0.5.0]]
 
 **Everyday work**
 
 - [[Work with panes]]
+- [[Themes and customization]]
+- [[Default folder app and Finder tags]]
 - [[Cloud storage and servers]]
 - [[Connect to a server]]
 - [[Work with synced cloud storage]]
@@ -21,6 +24,7 @@
 **When you need help**
 
 - [[Undo and recovery]]
+- [[App logs, privacy, and storage hygiene]]
 - [[Troubleshoot a workspace]]
 - [[Get help and share ideas]]
 - [[Build and contribute]]

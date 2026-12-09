@@ -12,6 +12,9 @@ Start with the active pane and the latest operation result. A restored workspace
 | A restored archive asks you to prepare it again | Reopen or prepare the archive from its current file. Review the target anew if it changed on disk. |
 | An update is missing | Check your installed version, Mac architecture and the matching [release notes](https://github.com/Respawn-Studios/Traverse/releases). For Homebrew installations, check the official cask. |
 | Controls or text feel crowded | Enlarge the interface in Settings and give the window more room. Use Reduced motion or system Reduce Motion if that helps. |
+| "Show in Finder" in Chrome or Safari still opens an older app | macOS caches `NSFileViewer` per running app. Quit (`Cmd+Q`) and reopen Chrome, Safari, or Firefox after changing **Settings -> General -> Default Folder App**. See [[Default folder app and Finder tags]]. |
+| A tagged hidden folder (such as `.codex`) does not appear in Tag search | Turn on **Show Hidden Files** (`⌘⇧.`). Sensitive credential folders such as `.ssh` and `.aws` remain excluded by privacy policy. |
+| Temporary caches or old update downloads need cleanup | Click **Clean Temporary Caches Now** in **Settings -> General -> Folder summaries and storage** or inspect **Help -> App Logs**. See [[App logs, privacy, and storage hygiene]]. |
 
 See [[Undo and recovery]] for stopped or uncertain writes, [[Connect to a server]] for connection problems and [[Work with synced cloud storage]] for provider-managed folders. **Help → Diagnostic Details…** can show the latest completed folder-access check.
 
