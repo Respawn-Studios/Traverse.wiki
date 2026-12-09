@@ -1,8 +1,6 @@
 # What is new in Traverse 0.6.1
 
-> Note: Traverse `0.6.1` is currently in local Preview testing ahead of its signed public release.
-
-Traverse `0.6.1` polishes the visual theme system across every surface, expands Default Folder App integration to Desktop double-clicks, completes Finder Color Tags, upgrades Properties headers, recreates App Logs with automatic redacted crash breadcrumbs, and adds unified background storage maintenance.
+Traverse `0.6.1` (build `158`, released December 10, 2026) polishes the visual theme system across every surface, expands Default Folder App integration to Desktop double-clicks, completes Finder Color Tags, upgrades Properties headers, recreates App Logs with automatic redacted crash breadcrumbs, and adds unified background storage maintenance.
 
 ## Highlights
 

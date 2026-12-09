@@ -9,7 +9,7 @@ A little more room for your files. Traverse brings local folders, 9 cloud storag
 | I want to… | Take me there |
 | --- | --- |
 | Install Traverse, run Guided Setup, or check for updates | [[Get started]] |
-| See everything new in Traverse 0.6.1 (Upcoming / Preview) | [[What is new in 0.6.1]] |
+| See everything new in Traverse 0.6.1 | [[What is new in 0.6.1]] |
 | See everything new in Traverse 0.6.0 | [[What is new in 0.6.0]] |
 | Customize themes, Liquid Glass transparency, and the sidebar | [[Themes and customization]] |
 | Set Traverse as your default folder app and use Finder Color Tags | [[Default folder app and Finder tags]] |
@@ -28,7 +28,7 @@ A little more room for your files. Traverse brings local folders, 9 cloud storag
 | Troubleshoot permissions or unavailable actions | [[Troubleshoot a workspace]] |
 | Ask for help or share ideas | [[Get help and share ideas]] |
 
-These walkthroughs cover the public direct edition (`0.6.0`). Start with the [release notes](https://github.com/Respawn-Studios/Traverse/releases) for your build, the [feature reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md), and the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md).
+These walkthroughs cover the public direct edition (`0.6.1`). Start with the [release notes](https://github.com/Respawn-Studios/Traverse/releases) for your build, the [feature reference](https://github.com/Respawn-Studios/Traverse/blob/main/docs/guides/features.md), and the [changelog](https://github.com/Respawn-Studios/Traverse/blob/main/CHANGELOG.md).
 
 ## Come say hello
 
